@@ -1,0 +1,33 @@
+body{
+    background-color: rgb(255, 96, 39);
+    color:aliceblue;
+}
+header{
+    text-align: center;
+    text-shadow: 4px 4px rgb(114, 95, 70);
+}
+h1{
+    text-transform: capitalize;
+    text-decoration: underline;
+
+}
+h2{
+    text-transform: capitalize;
+}
+ul{
+    list-style: square;
+}
+footer{
+    text-transform: uppercase;
+    font-family:'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    text-align: center;
+}
+#challenge{
+    transform: rotate(15deg);
+}
+#name{
+    background-color:rgba(165, 42, 42, 0.508);
+    border-radius: 20px;
+    padding: 10px;
+}
